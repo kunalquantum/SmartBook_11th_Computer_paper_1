@@ -1,0 +1,107 @@
+/* ── DataTypes ── */
+.typesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.typeCard {
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--uc) 22%, transparent);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  transition: border-color .2s;
+}
+.typeCard:hover { border-color: color-mix(in srgb, var(--uc) 55%, transparent); }
+.typeName  { font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--uc); margin-bottom: 4px; }
+.typeValue { font-family: var(--font-mono); font-size: 14px; color: var(--text); margin-bottom: 8px; word-break: break-all; }
+.typeMeta  { display: flex; flex-direction: column; gap: 2px; font-size: 10px; color: var(--text2); font-family: var(--font-mono); }
+.typeRange { color: var(--text3); font-size: 9px; line-height: 1.4; }
+
+/* ── Operators ── */
+.opSection { margin-bottom: 18px; }
+.opSectionLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.opGrid {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.opCard {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 11px 14px;
+  min-width: 105px;
+  transition: border-color .18s;
+}
+.opCard:hover { border-color: var(--uc); }
+.opSym    { font-family: var(--font-mono); font-size: 14px; font-weight: 700; color: var(--uc); margin-bottom: 2px; }
+.opResult { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--text); margin: 4px 0; }
+.opName   { font-size: 10px; color: var(--text2); }
+
+/* ── ControlFlow ── */
+.cfTabBar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.cfTab {
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  background: var(--bg3);
+  color: var(--text2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  transition: all .18s;
+  border-bottom: 2px solid transparent;
+}
+.cfTab:hover { color: var(--text); }
+.cfTabActive { background: color-mix(in srgb, var(--uc) 14%, transparent) !important; color: var(--uc) !important; border-bottom-color: var(--uc) !important; }
+
+.codePreview {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 2;
+  margin-bottom: 12px;
+}
+.cfOutput {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+/* ── Pointers ── */
+.memGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.memCard {
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+.memRow {
+  display: grid;
+  grid-template-columns: 70px 100px 1fr;
+  gap: 6px;
+  padding: 7px 10px;
+  background: var(--bg3);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  margin-bottom: 5px;
+}

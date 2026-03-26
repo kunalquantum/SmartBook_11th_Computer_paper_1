@@ -1,0 +1,95 @@
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.resultRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.resultRow3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bitsWrap {
+  margin: 14px 0;
+}
+.bitsLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text2);
+  margin-bottom: 8px;
+}
+.bitsRow {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.bit {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 17px;
+  border: 2px solid var(--border);
+  cursor: pointer;
+  transition: all .18s;
+  position: relative;
+  user-select: none;
+}
+.bit:hover { transform: scale(1.1); }
+.bitOne {
+  background: color-mix(in srgb, var(--bit-color) 22%, transparent);
+  border-color: var(--bit-color);
+  color: var(--bit-color);
+}
+.bitZero {
+  background: var(--bg3);
+  color: var(--text3);
+}
+.bitPos {
+  position: absolute;
+  bottom: 2px;
+  right: 3px;
+  font-size: 7px;
+  opacity: .55;
+}
+
+.codingGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+.codingCard {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+.codingCardTitle {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.codingCardDesc {
+  font-size: 11px;
+  color: var(--text2);
+  line-height: 1.6;
+}

@@ -1,0 +1,133 @@
+/* ── DevCycle ── */
+.stageBar {
+  display: flex;
+  gap: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+.stageBtn {
+  flex: 1;
+  padding: 12px 8px;
+  background: var(--bg3);
+  border: none;
+  border-right: 1px solid var(--border);
+  cursor: pointer;
+  text-align: center;
+  transition: background .18s;
+  border-bottom: 3px solid transparent;
+}
+.stageBtn:last-child { border-right: none; }
+.stageBtn:hover { background: var(--bg4); }
+.stageBtnActive {
+  background: color-mix(in srgb, var(--uc) 12%, transparent) !important;
+  border-bottom-color: var(--uc) !important;
+}
+.stageIcon { display: block; font-size: 20px; margin-bottom: 5px; }
+.stageName {
+  font-size: 10px;
+  color: var(--text2);
+  font-family: var(--font-mono);
+  letter-spacing: .5px;
+}
+.stageBtnActive .stageName { color: var(--uc); }
+
+.stageDetail {
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--uc) 28%, transparent);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+.stageDetailHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.pointsList { display: flex; flex-direction: column; gap: 8px; }
+.point {
+  display: flex;
+  gap: 10px;
+  padding: 9px 13px;
+  background: var(--bg3);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ── Flowchart ── */
+.pseudoBlock {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* ── Search / Sort shared ── */
+.arrayWrap {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.arrayCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.cellBox {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 15px;
+  border: 2px solid var(--border);
+  transition: all .28s;
+}
+.cellIdx {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--text3);
+}
+.statusBar {
+  padding: 11px 15px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* ── BubbleSort bars ── */
+.barsWrap {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  height: 150px;
+  padding: 0 6px;
+  margin-bottom: 14px;
+}
+.bar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.barFill {
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+  transition: all .26s ease;
+}
+.barVal {
+  font-family: var(--font-mono);
+  font-size: 10px;
+}

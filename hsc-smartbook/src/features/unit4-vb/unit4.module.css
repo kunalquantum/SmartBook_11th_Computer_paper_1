@@ -1,0 +1,178 @@
+/* ── VB IDE ── */
+.ideGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+.ideTab {
+  padding: 12px 8px;
+  background: var(--bg3);
+  border: none;
+  border-right: 1px solid var(--border);
+  cursor: pointer;
+  text-align: center;
+  transition: background .18s;
+  border-bottom: 3px solid transparent;
+}
+.ideTab:last-child { border-right: none; }
+.ideTab:hover { background: var(--bg4); }
+.ideTabActive {
+  background: color-mix(in srgb, var(--uc) 12%, transparent) !important;
+  border-bottom-color: var(--uc) !important;
+}
+.ideTabIcon { display: block; font-size: 20px; margin-bottom: 5px; }
+.ideTabName { font-size: 10px; color: var(--text2); font-family: var(--font-mono); }
+.ideTabActive .ideTabName { color: var(--uc); }
+
+.ideDetail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.ideDetailCard {
+  border-radius: var(--radius-md);
+  padding: 18px;
+}
+.ideDetailTitle {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.ideDetailDesc {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.7;
+}
+.ideItemList {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.ideItem {
+  padding: 6px 10px;
+  background: var(--bg3);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+/* ── VB Variables ── */
+.varGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.varCard {
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+.varTitle {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.codeBox {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* ── VB Form ── */
+.mockForm {
+  background: #c8c8c8;
+  border-radius: 6px;
+  padding: 4px;
+  border: 2px solid #888;
+}
+.mockTitleBar {
+  border-radius: 4px 4px 0 0;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.mockBody {
+  background: #f0f0f0;
+  border-radius: 0 0 4px 4px;
+  padding: 12px;
+  min-height: 120px;
+}
+.mockBtn {
+  background: #d4d0c8;
+  border: 2px outset #fff;
+  padding: 4px 14px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  cursor: pointer;
+  color: #000;
+  border-radius: 2px;
+  transition: background .15s;
+}
+.mockBtn:hover { background: #bbb; }
+.mockInput {
+  background: #fff;
+  border: 1px inset #888;
+  padding: 4px 8px;
+  font-size: 13px;
+  font-family: var(--font-sans);
+  color: #000;
+  border-radius: 2px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+.eventLog {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  min-height: 180px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.eventEntry {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 3px 0;
+  animation: fadeIn .2s ease;
+}
+
+/* ── VB Loops ── */
+.loopTabBar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.loopTab {
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  background: var(--bg3);
+  color: var(--text2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  transition: all .18s;
+  border-bottom: 2px solid transparent;
+}
+.loopTab:hover { color: var(--text); }
+.loopTabActive { background: color-mix(in srgb, var(--uc) 14%, transparent) !important; color: var(--uc) !important; border-bottom-color: var(--uc) !important; }

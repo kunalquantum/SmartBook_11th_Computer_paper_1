@@ -1,0 +1,136 @@
+/* ── Network Types ── */
+.netTabBar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.netTab {
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  background: var(--bg3);
+  color: var(--text2);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all .18s;
+  border-bottom: 2px solid transparent;
+}
+.netTab:hover { color: var(--text); }
+.netTabActive { background: color-mix(in srgb, var(--nc) 14%, transparent) !important; color: var(--nc) !important; border-bottom-color: var(--nc) !important; }
+
+.netGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.netSvg {
+  width: 100%;
+  background: var(--bg);
+  border-radius: var(--radius-md);
+}
+.netMeta { display: flex; flex-direction: column; gap: 10px; }
+.netMetaTitle {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.netMetaDesc {
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+.netStats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* ── Topology ── */
+.topoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.topoCard {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  cursor: pointer;
+  transition: border-color .18s;
+}
+.topoCard:hover { border-color: var(--uc); }
+.topoCardActive { border-color: var(--uc) !important; background: color-mix(in srgb, var(--uc) 6%, transparent) !important; }
+.topoName { font-family: var(--font-display); font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.topoDesc { font-size: 11px; color: var(--text2); line-height: 1.5; }
+
+/* ── Protocols ── */
+.protoTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.protoTable th {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text2);
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.protoTable td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  vertical-align: top;
+}
+.protoTable tr:last-child td { border-bottom: none; }
+.protoTable tr:hover td { background: var(--bg3); }
+
+/* ── Internet Apps ── */
+.appTabBar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.appTab {
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  background: var(--bg3);
+  color: var(--text2);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  transition: all .18s;
+  border-bottom: 2px solid transparent;
+}
+.appTab:hover { color: var(--text); }
+.appTabActive { background: color-mix(in srgb, var(--uc) 14%, transparent) !important; color: var(--uc) !important; border-bottom-color: var(--uc) !important; }
+.appGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.appCard {
+  background: var(--bg);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+.appFlow {
+  background: var(--bg3);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  font-size: 12px;
+  color: var(--text);
+  line-height: 2;
+}

@@ -1,0 +1,61 @@
+.resultBox {
+  background: var(--bg);
+  border: 1px solid color-mix(in srgb, var(--rc) 28%, transparent);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+}
+.resultValue {
+  font-family: var(--font-mono);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--rc);
+  word-break: break-all;
+}
+.resultLabel {
+  font-size: 10px;
+  color: var(--text2);
+  margin-top: 5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+}
+
+/* ─── StepList ─── */
+.stepList { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.stepItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 13px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.stepNum { color: var(--sc); min-width: 22px; font-weight: 700; }
+.stepTxt { color: var(--text); flex: 1; line-height: 1.5; }
+
+/* ─── InfoBox ─── */
+.infoBox {
+  padding: 13px 17px;
+  background: color-mix(in srgb, var(--ic) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ic) 28%, transparent);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  color: var(--text2);
+  line-height: 1.7;
+}
+
+/* ─── MonoBlock ─── */
+.monoBlock {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.9;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
